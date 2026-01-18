@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 # Sanskrit RAG using Google Gemini (CPU)
 
@@ -319,3 +320,6 @@ Multilingual Semantic Search Engines
 
 11) अस्य कथायाः शिक्षा का अस्ति ?
    What lesson does this story teach?   
+=======
+# Sanskrit-Document-Retrieval-Augmented-Generation-RAG-System
+>>>>>>> 946a1d6d596b1e560a3d34a950949dad546b4182
