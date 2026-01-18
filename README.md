@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 
 # Sanskrit RAG using Google Gemini (CPU)
 
@@ -50,8 +50,7 @@ static/ - CSS
 
 
 
-
-<!-- 
+ 
 
 The following is the details explanation of the project:
 
@@ -282,7 +281,7 @@ University e-Learning Platforms
 
 Multilingual Semantic Search Engines
 
-""" -->
+ 
 
 
 // Example Questions which can be used to ask the system: //
@@ -320,6 +319,3 @@ Multilingual Semantic Search Engines
 
 11) अस्य कथायाः शिक्षा का अस्ति ?
    What lesson does this story teach?   
-=======
-# Sanskrit-Document-Retrieval-Augmented-Generation-RAG-System
->>>>>>> 946a1d6d596b1e560a3d34a950949dad546b4182
