@@ -1,0 +1,104 @@
+flask
+google-genai
+sentence-transformers
+faiss-cpu
+pymupdf
+numpy
+
+
+1. Software Requirements
+Operating System:-
+
+Windows 10 / 11
+
+Linux (Ubuntu 20.04+)
+
+macOS (optional)
+
+Programming Language
+
+Python 3.9 or above
+
+Python Libraries
+
+Install using pip install -r requirements.txt
+
+flask               # Web application
+pypdf               # Sanskrit PDF text extraction
+sentence-transformers  # Embedding model
+faiss-cpu           # Vector database for similarity search
+google-genai        # Gemini LLM API
+numpy               # Numerical operations
+torch               # Deep learning backend
+pyyaml              # Configuration file reader
+
+
+1. Software Requirements
+Operating System
+
+Windows 10 / 11
+
+Linux (Ubuntu 20.04+)
+
+macOS (optional)
+
+Programming Language
+
+Python 3.9 or above
+
+Python Libraries
+
+Install using pip install -r requirements.txt
+
+flask               # Web application
+pypdf               # Sanskrit PDF text extraction
+sentence-transformers  # Embedding model
+faiss-cpu           # Vector database for similarity search
+google-genai        # Gemini LLM API
+numpy               # Numerical operations
+torch               # Deep learning backend
+pyyaml              # Configuration file reader
+
+
+3. API & Configuration Requirements
+
+Google Gemini API Key
+
+Environment variable:
+
+GOOGLE_API_KEY=your_key_here
+
+
+Config file (config.yaml):
+
+Embedding model name
+
+Top-K retrieval value
+
+LLM selection
+
+
+
+5. Functional Requirements
+
+Your system must:
+
+1) Upload Sanskrit PDF/Text
+
+2) Extract Devanagari correctly
+
+3) Normalize Unicode
+
+4) Chunk text semantically
+
+5)Generate embeddings
+
+6) Store in FAISS
+
+7) Retrieve top-K relevant chunks
+
+8) Pass context to LLM
+
+G9) enerate grounded answer
+
+10) Display in UI (Sanskrit / Hindi / English)

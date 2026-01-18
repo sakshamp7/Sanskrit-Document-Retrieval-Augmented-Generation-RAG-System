@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sanskrit RAG Intelligence</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="app-shell">
+        <header>
+            <h1>Sanskrit RAG Intelligence</h1>
+            <p>Retrieval-Augmented Reasoning over Classical Sanskrit Corpora</p>
+        </header>
+
+        <section class="panel">
+            <form method="post" enctype="multipart/form-data">
+                <div class="upload-row">
+                    <input type="file" id="file" name="file" hidden onchange="showFile(this)">
+                    <label for="file" class="upload-btn">Upload Document</label>
+                    <span id="file-name">
+                        {% if filename %}{{ filename }}{% else %}No file loaded{% endif %}
+                    </span>
+                </div>
+
+                <textarea name="question" placeholder="Enter a scholarly query in Sanskrit or English..."></textarea>
+
+                <div class="action-row">
+                    <button type="submit">Run Semantic Retrieval</button>
+                </div>
+            </form>
+        </section>
+
+        {% if answer %}
+        <section class="output">
+            <h2>Model Response</h2>
+            <pre>{{ answer }}</pre>
+        </section>
+        {% endif %}
+    </div>
+
+<script>
+function showFile(input) {
+    document.getElementById("file-name").innerText = input.files[0].name;
+}
+</script>
+</body>
+</html>
